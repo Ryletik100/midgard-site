@@ -362,7 +362,20 @@ a { color: var(--bronze); }
 .error p { margin: 6px 0 0; }
 .empty-state { padding: 48px 0; color: var(--text-dim); font-size: 15px; line-height: 1.7; }
 
+.lore { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px 86px; }
+.lore-inner { max-width: 760px; margin: 0 auto; padding-top: 40px; border-top: 1px solid var(--line); }
+.lore-kicker { margin: 0 0 12px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--bronze); }
+.lore-title { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(2.1rem, 4.6vw, 3rem); line-height: 1.08; color: var(--text); }
+.lore-source { display: inline-block; margin: 16px 0 0; padding: 5px 11px; border: 1px solid var(--line-strong); border-radius: 2px; font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mute); }
+.lore-text { margin-top: 34px; font-size: calc(1.06rem * var(--reader-scale, 1)); line-height: 1.82; color: #ddd4c2; overflow-wrap: anywhere; }
+.lore-text h3 { margin: 36px 0 12px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: calc(1.55rem * var(--reader-scale, 1)); line-height: 1.2; color: var(--text); }
+.lore-text h3:first-child { margin-top: 0; }
+.lore-text p { margin: 0; }
+.lore-text p + p { margin-top: 1em; }
+.lore-note { color: var(--bronze); font-size: 0.92em; letter-spacing: 0.03em; }
+.lore-ps { margin-top: 28px !important; padding-top: 18px; border-top: 1px solid var(--line); color: var(--text-dim); font-style: italic; }
 @media (max-width: 860px) {
+  .lore { padding: 0 18px 64px; }
   .chronicle { grid-template-columns: minmax(0, 1fr); gap: 26px; padding: 20px 18px 56px; }
   .epochs { position: static; min-width: 0; }
   .reading { min-width: 0; }
@@ -434,6 +447,39 @@ a { color: var(--bronze); }
     </main>
   </div>
 
+  <section class="lore" id="sredizemye" aria-labelledby="loreTitle">
+    <div class="lore-inner">
+      <p class="lore-kicker">Отдельная запись · вне эпох</p>
+      <h2 class="lore-title" id="loreTitle">История «Средиземья»</h2>
+      <p class="lore-source">вырвано из Дискорда</p>
+      <article class="lore-text">
+        <h3>Введение</h3>
+        <p>Среди безмолвной пустоты, где воцарившаяся Тьма, беспрекословно подчиняясь своей идеи тотального хаоса и вседозволенности, уничтожала любой росток жизни на справедливое будущее...</p>
+
+        <h3>Чудо</h3>
+        <p>Мир без надежды и любви, однажды озарился ярким внеземным сиянием, ослепляюще заявив о своем появлении, явилось доселе неизвестное существо ознаменовавшее начало новой эпохи - эпохи Средиземья.</p>
+
+        <h3>Новое начало</h3>
+        <p>Посланный самим Создателем, как передавали мирные жители, что могли его узреть, не потеряв дар речи, зоркость зрения и сумевшие первые вступить с ним в диалог. Посланник представлялся пред всеми в качестве Пророка, он нес весть народу что явился чтобы дать каждому божьему создаеию право на жизнь, любовь, свободу и вере своим идеалам. Те кто смогли услышать благую весть от него, не могли поверить, что их гонениям наконец пришел конец. Радостные они, до сих пор не веря, что они только что могли узреть, устремились к своим родным и близким, дабы поделиться вестью.</p>
+
+        <h3>О Паладинах</h3>
+        <p>Следующие несколько дней свидетели, видевшие Пророка, ощущали изменения в своей обыденной жизни. Их бурлящую кровь придала им нечеловеческую силу, острый как лезвие разум и здоровье сравнимое с богами. А объединившись все вместе они переходили в ипостаси сравнимые и правда только с богами. Но простой люд, замечавший в них все эти изменения, прозвал их - Избранные. Именно это объединение в будущем и сыграет свою роль в обороне Средиземья от Первого Нашествия Тьмы...</p>
+
+        <h3>Многомирье</h3>
+        <p>Однако Средиземье было не единственным миром появившиеся по воле Создателя..<br>
+        Существовал также Мир Свободы его насилял храбрый народ, отстаивавший свои взгляды и интересы в частых войнах уже 3 года..<br>
+        Когда Средиземье заявило что оно теперь сможет дать надежду на мир, жители Свободы небольшими группами хлынули туда по мосту что соединял Миры, дабы больше узнать об этом мире...</p>
+
+        <h3>Пролог</h3>
+        <p class="lore-note">[Этап закрытого beta-тестирования]</p>
+        <p>В первые дни существования порядка, был создан Орден защитников, состоявших исключительно из Избранных. Инициатором выступил Пророк понимающий, что шанс на жизнь даётся не всегда, и его надо заслужить. Он покинул Мир оставив задачи по его сохранению Избранным. После наступил долгожданный покой. Жители Средиземья и те кого он принял начали создавать свои цивилизации и ни одна сила Тьмы больше не бросала вызов Ордену, казалось этот мир будет вечен...</p>
+
+        <p class="lore-ps">p. s. Каждый игрок может повлиять на написание Истории сервера<br>
+        и то какой след оставит каждый зависит только от вас!</p>
+      </article>
+    </div>
+  </section>
+
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-col footer-about">
@@ -464,14 +510,7 @@ a { color: var(--bronze); }
       // Названия эпох. Пока не заданы — на странице показываются технические подписи.
       // Чтобы задать свои, впишите их сюда, например:
       // '0': ['Эпоха нулевая', 'До нашей эры'],
-      var epohaNames = {
-        '0': ['Введение', 'История «Средиземья» · вырвано из Дискорда'],
-        '1': ['Чудо', 'вырвано из Дискорда'],
-        '2': ['Новое начало', 'вырвано из Дискорда'],
-        '3': ['О Паладинах', 'вырвано из Дискорда'],
-        '4': ['Многомирье', 'вырвано из Дискорда'],
-        '5': ['Пролог', 'Этап закрытого beta-тестирования · вырвано из Дискорда']
-      };
+      var epohaNames = {};
 
       var VISITED_KEY = 'midgard_visited_v1';
       var LAST_KEY = 'midgard_last_epoch_v1';
